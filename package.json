@@ -1,0 +1,44 @@
+{
+  "name": "hide-codex",
+  "version": "0.1.0",
+  "description": "Non-interactive contract-and-gate harness for Codex CLI",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "bin": {
+    "hide-codex": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "templates",
+    "README.md",
+    "README.ja.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "lint": "biome check src tests",
+    "format": "biome check --write src tests",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test '.test-dist/tests/**/*.test.js'"
+  },
+  "keywords": [
+    "codex",
+    "harness",
+    "cli",
+    "ai-coding",
+    "guardrails",
+    "contract"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tonny-lec/hide-codex.git"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.9",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

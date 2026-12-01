@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.test-dist/
+.harness/runs/
+.harness/worktrees/
+gemini_log.md
+.DS_Store
+*.tsbuildinfo
