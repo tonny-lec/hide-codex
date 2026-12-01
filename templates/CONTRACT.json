@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "task_id": "task-001",
+  "base_ref": "HEAD",
+  "allowed_paths": [
+    "src/features/example/**"
+  ],
+  "locked_files": [
+    "src/infra/api/client.ts"
+  ],
+  "static_checks": [],
+  "verify_commands": [
+    {
+      "name": "test",
+      "command": "npm test",
+      "timeout_seconds": 120
+    }
+  ],
+  "suppression_check": {
+    "enabled": true,
+    "allow_paths": []
+  },
+  "worker": {
+    "adapter": "codex",
+    "reasoning_effort": "medium",
+    "timeout_seconds": 300
+  },
+  "auditor": {
+    "adapter": "claude",
+    "enabled": true,
+    "timeout_seconds": 180
+  },
+  "max_retries": 2
+}
